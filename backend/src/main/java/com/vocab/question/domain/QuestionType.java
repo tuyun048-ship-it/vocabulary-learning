@@ -1,0 +1,17 @@
+package com.vocab.question.domain;
+
+public enum QuestionType {
+    MULTIPLE_CHOICE,
+    WORD_MATCHING,
+    WORD_MATCHING_LISTENING,
+    MEANING_CHOICE,
+    FILL_BLANK,
+    CONTEXT_FILL,
+    GRAMMAR,
+    DIALOGUE_COMPLETION,
+    SENTENCE_TRANSLATION,
+    WORD_BLOCK_ORDERING,
+    LISTENING,
+    SENTENCE_INPUT,
+    SPELLING
+}
